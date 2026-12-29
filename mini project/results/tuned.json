@@ -1,0 +1,7 @@
+{
+ "ewc": {"lam": 10.0},
+ "lwf": {"alpha": 1.0},
+ "icarl": {"alpha": 1.0},
+ "dccil": {"lam": 0.01, "alpha": 1.0},
+ "hybrid": {"lam": 0.1, "alpha": 1.0}
+}
